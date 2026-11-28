@@ -29,16 +29,16 @@
   },
   "34ed91d3-3b01-426e-b71b-fdb8e82343c1": {
    "awayMp": "fdfbfaff-a031-49f9-8218-996cbe5a93e9",
-   "awayScore": 47,
+   "awayScore": 46,
    "date": "2026-11-27",
    "forfeit": false,
    "gameId": "wa26-0008",
    "homeMp": "98c261f7-81dc-4729-8d39-cef61756f4b4",
-   "homeScore": 47,
+   "homeScore": 44,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
-   "winner": "tie"
+   "winner": "away"
   },
   "38f46c55-2c8a-44e4-bd38-93978de887fe": {
    "awayMp": "9102a0af-8505-4258-930d-670fab8001d5",
