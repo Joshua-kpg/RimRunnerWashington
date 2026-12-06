@@ -2829,12 +2829,12 @@
    "gameId": "wa26-x040",
    "gameType": "non-conference",
    "homeMp": "7ab3308e-8e36-4a18-9de7-35b9b23220b8",
-   "homeScore": 50,
+   "homeScore": 38,
    "neutral": false,
    "source": "scores-page",
    "state": "applied",
    "verified": true,
-   "winner": "home"
+   "winner": "away"
   },
   "816d3d83-3617-4c42-987a-0893ef1c8ecd": {
    "awayMp": "1132c53d-7dff-426b-af86-3bcace639276",
