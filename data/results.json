@@ -3563,7 +3563,7 @@
   },
   "45afacb7-d0b2-47a6-acbb-4362b493260e": {
    "awayMp": "890e75ad-07a3-4e23-8244-b5de8578b14c",
-   "awayScore": 51,
+   "awayScore": 71,
    "date": "2026-12-15",
    "forfeit": false,
    "gameId": "wa26-0830",
@@ -3707,12 +3707,12 @@
   },
   "47d31b5e-2395-4ef4-b059-b92c859ed15c": {
    "awayMp": "26b90e9b-87c3-4104-ab72-1fa5779b7858",
-   "awayScore": 51,
+   "awayScore": 76,
    "date": "2026-12-15",
    "forfeit": false,
    "gameId": "wa26-0895",
    "homeMp": "b8db65a4-2341-453a-a83a-44bb6c4f28c9",
-   "homeScore": 41,
+   "homeScore": 4,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
