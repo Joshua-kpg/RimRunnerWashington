@@ -14208,6 +14208,21 @@
    "verified": true,
    "winner": "away"
   },
+  "9e7629dd-9c62-4184-9e23-ecddcd6b4cc1": {
+   "awayMp": "79a7d74f-7f4d-4028-8751-6736f89a9a73",
+   "awayScore": 45,
+   "date": "2026-12-30",
+   "forfeit": false,
+   "gameId": "wa26-x327",
+   "gameType": "non-conference",
+   "homeMp": "21ef0e3d-7653-4fea-b0cd-df96bba66271",
+   "homeScore": 36,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "9ea955bf-8a2a-4eac-bc89-9a79e6472ee2": {
    "awayMp": "c8c7651d-01d2-4e52-8898-06645d9f0a85",
    "awayScore": 90,
